@@ -1,0 +1,5 @@
+services:
+  bun:
+    build:
+      context: .
+      dockerfile: bun.dockerfile
